@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_home" android:icon="@drawable/ic_home" android:title="בית" />
+    <item android:id="@+id/nav_calendar" android:icon="@drawable/ic_calendar" android:title="לוח שנה" />
+    <item android:id="@+id/nav_assistant" android:icon="@drawable/ic_sparkle" android:title="עוזר" />
+    <item android:id="@+id/nav_family" android:icon="@drawable/ic_family" android:title="משפחה" />
+</menu>

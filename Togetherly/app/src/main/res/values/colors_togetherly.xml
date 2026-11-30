@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tg_primary">#4F46E5</color>
+    <color name="tg_primary_dark">#3730A3</color>
+    <color name="tg_primary_light">#EEF0FF</color>
+    <color name="tg_bg">#F6F7FB</color>
+    <color name="tg_surface">#FFFFFF</color>
+    <color name="tg_text">#1F2433</color>
+    <color name="tg_text_muted">#5B6170</color>
+    <color name="tg_border">#D5D9E3</color>
+    <color name="tg_divider">#EEF0F4</color>
+    <color name="tg_danger">#B91C1C</color>
+    <color name="tg_warning_bg">#FFF7E6</color>
+    <color name="tg_warning_border">#F5D9A8</color>
+    <color name="tg_warning_text">#7A4B00</color>
+    <!-- member colors -->
+    <color name="member_mom">#0F766E</color>
+    <color name="member_mom_light">#E6F4F1</color>
+    <color name="member_dad">#1D4ED8</color>
+    <color name="member_dad_light">#E0E9FF</color>
+    <color name="member_me">#C2410C</color>
+    <color name="member_me_light">#FDEBDD</color>
+    <color name="member_sister">#7E22CE</color>
+    <color name="member_sister_light">#F3E8FF</color>
+    <color name="member_all">#475569</color>
+    <color name="member_all_light">#E2E8F0</color>
+</resources>
