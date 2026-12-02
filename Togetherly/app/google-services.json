@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "579350594694",
+    "project_id": "togetherly-c806e",
+    "storage_bucket": "togetherly-c806e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579350594694:android:41efb85bb37da72d60bd07",
+        "android_client_info": {
+          "package_name": "me.maayan.togetherly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWm23rv1oJX1awrqMCHur7PF0kQYzuYKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
