@@ -16,10 +16,6 @@ import android.widget.TextView;
 import android.content.Intent;
 import android.widget.Toast;
 
-/**
- * מסך התחברות
- * Layout: res/layout/activity_login.xml
- */
 public class LoginActivity extends AppCompatActivity {
 
     private TextInputEditText etEmail;
@@ -35,6 +31,7 @@ public class LoginActivity extends AppCompatActivity {
 
         initViews();
         setListeners();
+
         FirebaseUser current = FirebaseAuth.getInstance().getCurrentUser();
         if (current != null) {
             goToNextScreen(current.getUid());
@@ -54,6 +51,7 @@ public class LoginActivity extends AppCompatActivity {
             String email = etEmail.getText().toString().trim();
             String password = etPassword.getText().toString();
 
+            //Fields Check
             if (!Patterns.EMAIL_ADDRESS.matcher(email).matches()) {
                 etEmail.setError("כתובת מייל לא תקינה");
                 return;

@@ -18,10 +18,6 @@ import android.widget.Toast;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * מסך הרשמה
- * Layout: res/layout/activity_register.xml
- */
 public class RegisterActivity extends AppCompatActivity {
 
     private ImageButton btnBack;

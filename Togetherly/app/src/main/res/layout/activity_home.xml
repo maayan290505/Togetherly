@@ -107,12 +107,6 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="מעין" />
-                    <com.google.android.material.chip.Chip
-                        android:id="@+id/chip_sister"
-                        style="@style/Widget.Material3.Chip.Filter"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="נועה" />
                 </com.google.android.material.chip.ChipGroup>
             </HorizontalScrollView>
 
