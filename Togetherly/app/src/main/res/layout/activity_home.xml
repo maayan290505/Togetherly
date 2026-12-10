@@ -88,25 +88,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="הכל"
-                        android:checked="true" />
-                    <com.google.android.material.chip.Chip
-                        android:id="@+id/chip_mom"
-                        style="@style/Widget.Material3.Chip.Filter"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="אמא" />
-                    <com.google.android.material.chip.Chip
-                        android:id="@+id/chip_dad"
-                        style="@style/Widget.Material3.Chip.Filter"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="אבא" />
-                    <com.google.android.material.chip.Chip
-                        android:id="@+id/chip_me"
-                        style="@style/Widget.Material3.Chip.Filter"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="מעין" />
+                        android:checked="true"/>
                 </com.google.android.material.chip.ChipGroup>
             </HorizontalScrollView>
 
